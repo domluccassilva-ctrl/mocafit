@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
+<script>try{if(localStorage.getItem("mocafit-tema")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -55,6 +56,30 @@ svg{flex:none}
 .btn-claro{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 .btn-claro:hover{background:rgba(255,255,255,.26)}
 .topo .btn{padding:11px 16px;font-size:13px}
+:root[data-theme="dark"] .btn-ink{background:var(--roxo)}
+:root[data-theme="dark"] .filtro[aria-pressed="true"]{background:var(--roxo);border-color:var(--roxo)}
+:root[data-theme="dark"] .preco{background:#f4eff7}
+
+/* ---------- botão de tema (elástico) ---------- */
+.tema{margin-left:auto;margin-right:12px;position:relative;width:68px;height:36px;border:0;padding:0;border-radius:999px;cursor:pointer;
+  background:var(--chip);box-shadow:inset 0 0 0 1px var(--borda);transition:background .4s ease}
+.tema .ic{position:absolute;top:50%;width:16px;height:16px;transform:translateY(-50%);color:var(--apoio);transition:opacity .3s,transform .5s cubic-bezier(.34,1.8,.5,1)}
+.tema .sol{left:10px}.tema .lua{right:10px}
+.tema .bola-t{position:absolute;top:4px;left:4px;width:28px;height:28px;transition:transform .65s cubic-bezier(.68,-.6,.32,1.6)}
+.tema .bola-t i{display:grid;place-items:center;width:100%;height:100%;border-radius:999px;background:#fff;color:#e7a21b;
+  box-shadow:0 2px 6px rgba(29,21,36,.25),0 0 0 1px rgba(29,21,36,.05)}
+.tema .bola-t svg{width:16px;height:16px}
+.tema .bola-t .lua-b{display:none}
+:root[data-theme="dark"] .tema{background:#3a2f44}
+:root[data-theme="dark"] .tema .bola-t{transform:translateX(32px)}
+:root[data-theme="dark"] .tema .bola-t i{background:var(--roxo);color:#fff}
+:root[data-theme="dark"] .tema .bola-t .sol-b{display:none}
+:root[data-theme="dark"] .tema .bola-t .lua-b{display:block}
+:root[data-theme="dark"] .tema .sol{opacity:1}
+.tema.puxa .bola-t i{animation:estica .65s cubic-bezier(.3,.7,.3,1)}
+.tema.puxa .ic{transform:translateY(-50%) scale(.6)}
+@keyframes estica{0%{transform:scale(1,1)}25%{transform:scale(1.55,.78)}50%{transform:scale(.82,1.14)}70%{transform:scale(1.1,.94)}85%{transform:scale(.97,1.03)}100%{transform:scale(1,1)}}
+.tema:focus-visible{outline:2px solid var(--roxo);outline-offset:3px}
 
 /* ---------- capa ---------- */
 .capa{padding:8px 0 0}
@@ -123,9 +148,23 @@ main{padding-bottom:40px}
 .info h3{font-size:16px;font-weight:700;letter-spacing:-.3px;line-height:1.25}
 .vars li em{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.5px;color:var(--roxo-tx);background:var(--sup);border-radius:999px;padding:2px 6px;margin-left:2px}
 .vars{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.vars li{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border-radius:999px;padding:5px 10px 5px 6px;font-size:12px;color:var(--texto);font-weight:500}
+.vars li{display:contents}
+.opcao{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border:0;border-radius:999px;padding:5px 10px 5px 6px;font:500 12px "Plus Jakarta Sans",sans-serif;color:var(--texto);cursor:pointer;
+  box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s,background .2s,transform .25s cubic-bezier(.34,1.8,.5,1)}
+.opcao:hover{box-shadow:inset 0 0 0 1.5px var(--roxo)}
+.opcao:active{transform:scale(.94)}
+.opcao[aria-checked="true"]{background:var(--roxo);color:#fff;box-shadow:none}
+.opcao[aria-checked="true"] b{color:#fff}
+.opcao[aria-checked="true"] em{background:rgba(255,255,255,.25);color:#fff}
+.opcao[aria-checked="true"] .bola{box-shadow:0 0 0 2px #fff}
+.opcao:focus-visible{outline:2px solid var(--roxo);outline-offset:2px}
 .vars li b{color:var(--ink);font-weight:700}
-.vars li.grupo{background:none;padding:2px 0 0;width:100%;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--apoio)}
+.dica{font-size:11.5px;color:var(--apoio);margin-top:-4px;min-height:1em;transition:color .2s}
+.dica.ok{color:var(--roxo-tx);font-weight:700}
+.dica.erro{color:#d14b6c;font-weight:700}
+.vars.treme{animation:treme .45s}
+@keyframes treme{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.vars li.grupo{display:block;background:none;padding:2px 0 0;width:100%;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--apoio)}
 .bola{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(29,21,36,.18)}
 .pedir{margin-top:auto;width:100%;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);padding:12px 16px;font-size:13px}
 .pedir:hover{background:var(--roxo);color:#fff;box-shadow:inset 0 0 0 1.5px var(--roxo)}
@@ -191,7 +230,7 @@ dialog::backdrop{background:rgba(20,16,24,.6)}
   .busca{width:100%}
   .secao-topo p{display:none}
   .info h3{font-size:14px}
-  .vars li{font-size:11px;padding:4px 8px 4px 5px}
+  .opcao{font-size:11px;padding:5px 8px 5px 5px}
   .bola{width:12px;height:12px}
   .pedir{padding:11px 10px;font-size:12px}
   .preco{font-size:12px;padding:7px 10px;left:8px;top:8px}
@@ -209,6 +248,14 @@ dialog::backdrop{background:rgba(20,16,24,.6)}
 <header class="topo">
   <div class="wrap">
     <a class="logo" href="#" aria-label="Moça Fit - Moda Fitness"><img src="fotos/icone.png" alt=""><span class="logo-txt"><span>Moça <b>Fit</b></span><small>Moda Fitness</small></span></a>
+    <button class="tema" id="tema" type="button" role="switch" aria-checked="false" aria-label="Tema escuro">
+      <svg class="ic sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="ic lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <span class="bola-t"><i>
+        <svg class="sol-b" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/></svg>
+        <svg class="lua-b" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </i></span>
+    </button>
     <a class="btn btn-ink zap" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
       <span>63 9 9255-7847</span>
@@ -375,6 +422,17 @@ const tam = t => t.split("/").map(x => x === "U" ? "Único" : x).join(" · ");
 const n3 = n => String(n).padStart(3, "0");
 const sku = (num, t) => `MF-${n3(num)}-${t === "U" ? "UN" : t}`;
 
+/* botão de tema: claro é o padrão; a escolha fica salva neste aparelho */
+const botaoTema = document.getElementById("tema");
+const marcaTema = () => botaoTema.setAttribute("aria-checked", document.documentElement.dataset.theme === "dark");
+marcaTema();
+botaoTema.addEventListener("click", () => {
+  const novo = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = novo; marcaTema();
+  botaoTema.classList.remove("puxa"); void botaoTema.offsetWidth; botaoTema.classList.add("puxa");
+  try { localStorage.setItem("mocafit-tema", novo); } catch(e) {}
+});
+botaoTema.addEventListener("animationend", () => botaoTema.classList.remove("puxa"));
 document.querySelectorAll(".zap").forEach(a => a.href = zapLink("Olá! Vi o catálogo da Moça Fit e queria tirar uma dúvida."));
 const f = document.getElementById("faixa");
 const itensFaixa = ["Conjuntos","Leggings","Shorts duplos","Tops","Jaquetas","Macacões","Pix e cartão"].map(t => `<span>${t}</span><b>✦</b>`).join("");
@@ -392,9 +450,14 @@ let catAtual = "todas";
 
 const secoes = document.getElementById("secoes");
 function card(p, idx){
-  const vars = p.vars.map(v => v.grupo ? `<li class="grupo">${esc(v.grupo)}</li>` :
-    `<li>${bola(v[0])}${esc(v[0])} <b>${tam(v[1])}</b><em>${n3(v[2])}</em></li>`).join("");
-  const msg = `Olá! Tenho interesse no(a) ${p.nome} (${brl(p.preco)}) do catálogo da Moça Fit. Código da cor que eu quero: `;
+  // uma opção clicável por cor + tamanho
+  let grupo = "", total = 0;
+  const vars = p.vars.map(v => {
+    if (v.grupo) { grupo = v.grupo; return `<li class="grupo">${esc(v.grupo)}</li>`; }
+    return v[1].split("/").map(t => { total++;
+      return `<li><button type="button" class="opcao" role="radio" aria-checked="false" data-cor="${esc(v[0])}" data-tam="${t}" data-num="${v[2]}" data-grupo="${esc(grupo)}">${bola(v[0])}${esc(v[0])} <b>${tam(t)}</b><em>${n3(v[2])}</em></button></li>`;
+    }).join("");
+  }).join("");
   return `<article class="card">
     <button class="foto" data-idx="${idx}" aria-label="Ver fotos de ${esc(p.nome)}">
       <img src="${foto(p.fotos[0])}" alt="${esc(p.nome)}" loading="lazy">
@@ -404,8 +467,9 @@ function card(p, idx){
     </button>
     <div class="info">
       <h3>${esc(p.nome)}</h3>
-      <ul class="vars">${vars}</ul>
-      <a class="btn pedir" href="${zapLink(msg)}" target="_blank" rel="noopener">Quero essa</a>
+      <ul class="vars" role="radiogroup" aria-label="Escolha cor e tamanho">${vars}</ul>
+      <p class="dica">${total > 1 ? "Toque para escolher cor e tamanho" : "Disponível"}</p>
+      <a class="btn pedir" href="#" data-idx="${idx}" target="_blank" rel="noopener">Quero essa</a>
     </div>
   </article>`;
 }
@@ -424,6 +488,7 @@ function render(){
       <div class="grade">${itens.map(([p,i]) => card(p,i)).join("")}</div></section>`;
   }).join("");
   document.getElementById("vazio").style.display = total ? "none" : "block";
+  secoes.querySelectorAll(".card").forEach(c => { const o = c.querySelectorAll(".opcao"); if (o.length === 1) escolhe(o[0]); });
   secoes.querySelectorAll(".card").forEach((c,k) => { c.style.transitionDelay = `${(k%4)*70}ms`; obs ? obs.observe(c) : c.classList.add("vis"); });
 }
 document.getElementById("busca").addEventListener("input", render);
@@ -439,6 +504,37 @@ function mostra(){
   document.getElementById("visAnt").style.display = document.getElementById("visProx").style.display = atual.fotos.length > 1 ? "grid" : "none";
 }
 const passo = d => { fi = (fi + d + atual.fotos.length) % atual.fotos.length; mostra(); };
+/* escolha de cor + tamanho e pedido no WhatsApp */
+function limpa(card){
+  card.querySelectorAll(".opcao").forEach(o => o.setAttribute("aria-checked", "false"));
+  const btn = card.querySelector(".pedir");
+  btn.href = "#"; btn.classList.remove("pronto"); btn.textContent = "Quero essa";
+  const dica = card.querySelector(".dica"); dica.className = "dica"; dica.textContent = "Toque para escolher cor e tamanho";
+}
+function escolhe(op){
+  const card = op.closest(".card");
+  // tocar de novo na opção já marcada desfaz a seleção
+  if (op.getAttribute("aria-checked") === "true") { limpa(card); return; }
+  card.querySelectorAll(".opcao").forEach(o => o.setAttribute("aria-checked", o === op));
+  const p = PECAS[+card.querySelector(".pedir").dataset.idx], d = op.dataset;
+  const peca = p.nome + (d.grupo ? ` (${d.grupo})` : "");
+  const tamTxt = d.tam === "U" ? "tamanho único" : `tamanho ${d.tam}`;
+  const msg = `Olá! Quero esta peça do catálogo da Moça Fit:\n• ${peca}\n• Cor: ${d.cor}\n• ${tamTxt[0].toUpperCase() + tamTxt.slice(1)}\n• Código: ${sku(+d.num, d.tam)}\n• Valor: ${brl(p.preco)}`;
+  const btn = card.querySelector(".pedir");
+  btn.href = zapLink(msg); btn.classList.add("pronto");
+  btn.textContent = `Quero ${d.cor} ${d.tam === "U" ? "· Único" : "· " + d.tam}`;
+  const dica = card.querySelector(".dica"); dica.className = "dica ok"; dica.textContent = `Selecionado: ${d.cor}, ${tamTxt}`;
+}
+secoes.addEventListener("click", e => {
+  const op = e.target.closest(".opcao"); if (op) { escolhe(op); return; }
+  const btn = e.target.closest(".pedir");
+  if (btn && !btn.classList.contains("pronto")) {
+    e.preventDefault();
+    const card = btn.closest(".card"), vars = card.querySelector(".vars"), dica = card.querySelector(".dica");
+    dica.className = "dica erro"; dica.textContent = "Escolha a cor e o tamanho primeiro";
+    vars.classList.remove("treme"); void vars.offsetWidth; vars.classList.add("treme");
+  }
+});
 secoes.addEventListener("click", e => { const b = e.target.closest(".foto"); if(!b) return; atual = PECAS[+b.dataset.idx]; fi = 0; mostra(); vis.showModal(); });
 document.getElementById("visFechar").onclick = () => vis.close();
 document.getElementById("visAnt").onclick = () => passo(-1);
