@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moça Fit - Moda Fitness</title>
+<link rel="icon" type="image/png" href="fotos/icone.png">
+<link rel="apple-touch-icon" href="fotos/icone.png">
+<meta name="description" content="Catálogo de dezembro 2026 da Moça Fit: shorts, leggings, tops, conjuntos e macacões fitness.">
+<meta name="theme-color" content="#9875a6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --roxo:#9875a6; --roxo-esc:#6f4f7f; --roxo-tx:#7a5a8b; --roxo-claro:#efe8f3; --lima:#c3f53c;
+  --bg:#faf8fb; --sup:#ffffff; --ink:#1d1524; --texto:#5d5266; --apoio:#8a7f91; --borda:#ebe4ef; --chip:#f3eef6;
+  --sombra:0 1px 2px rgba(29,21,36,.05),0 12px 32px -12px rgba(29,21,36,.18);
+  --raio:24px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141018; --sup:#1d1823; --ink:#f4eff7; --texto:#c3b8ca; --apoio:#9a8fa1; --borda:#2c2433; --chip:#262030;
+    --roxo-tx:#c4a6d2; --roxo-claro:#2a2131; --sombra:0 1px 2px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141018; --sup:#1d1823; --ink:#f4eff7; --texto:#c3b8ca; --apoio:#9a8fa1; --borda:#2c2433; --chip:#262030;
+  --roxo-tx:#c4a6d2; --roxo-claro:#2a2131; --sombra:0 1px 2px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.sora{font-family:Sora,"Plus Jakarta Sans",sans-serif}
+svg{flex:none}
+
+/* ---------- cabeçalho ---------- */
+.topo{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:40px;width:auto}
+.logo-txt{display:flex;flex-direction:column;gap:3px;font:800 18px/1 Sora,sans-serif;letter-spacing:-.4px;color:var(--roxo-tx)}
+.logo-txt b{color:#4fc21b;font-weight:800}
+.logo-txt small{font:600 10px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:var(--apoio)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:700 14px/1 "Plus Jakarta Sans",sans-serif;border-radius:999px;padding:14px 22px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.btn-roxo{background:var(--roxo);color:#fff;box-shadow:0 10px 24px -10px rgba(152,117,166,.9)}
+.btn-roxo:hover{background:var(--roxo-esc)}
+.btn-ink{background:#1d1524;color:#fff}
+.btn-claro{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.btn-claro:hover{background:rgba(255,255,255,.26)}
+.topo .btn{padding:11px 16px;font-size:13px}
+
+/* ---------- capa ---------- */
+.capa{padding:8px 0 0}
+.capa-box{position:relative;border-radius:32px;overflow:hidden;background:radial-gradient(120% 90% at 0% 0%,#b293c0 0%,#9875a6 38%,#6f4f7f 100%);color:#fff;display:grid;grid-template-columns:1fr 1.1fr;gap:24px;padding:56px 0 56px 56px;min-height:600px}
+.capa-box::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");pointer-events:none;mix-blend-mode:overlay}
+.capa-txt{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.selo{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);border-radius:999px;padding:8px 14px;font-size:12px;font-weight:700;letter-spacing:.4px}
+.selo i{width:8px;height:8px;border-radius:50%;background:var(--lima);box-shadow:0 0 0 4px rgba(195,245,60,.25)}
+.capa h1{font-size:clamp(46px,6.4vw,88px);line-height:.95;font-weight:800;letter-spacing:-2.5px;margin:22px 0 18px}
+.capa h1 em{display:block;font-style:normal;color:var(--lima);font-size:.52em;letter-spacing:-1px;margin-top:10px}
+.capa p{font-size:17px;max-width:420px;color:rgba(255,255,255,.86)}
+.capa .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.capa .acoes .btn-roxo{background:#fff;color:#4a3456;box-shadow:0 12px 28px -12px rgba(0,0,0,.45)}
+.capa .acoes .btn-roxo:hover{background:var(--lima);color:#1d1524}
+.fotos-capa{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:center;padding-right:28px;margin-right:-1px}
+.fotos-capa figure{border-radius:22px;overflow:hidden;aspect-ratio:9/16;box-shadow:0 30px 60px -24px rgba(29,21,36,.6);transform:translateY(var(--y,0));animation:flutua 7s ease-in-out infinite;animation-delay:var(--d,0s)}
+.fotos-capa figure:nth-child(1){--y:24px;--d:0s}
+.fotos-capa figure:nth-child(2){--y:-28px;--d:-2s}
+.fotos-capa figure:nth-child(3){--y:12px;--d:-4s}
+.fotos-capa figure:nth-child(4){--y:-36px;--d:-1s}
+.fotos-capa img{width:100%;height:100%;object-fit:cover}
+@media (min-width:1081px){.capa-box{grid-template-columns:.95fr 1.25fr}.fotos-capa figure{aspect-ratio:auto;height:470px}}
+@keyframes flutua{0%,100%{transform:translateY(var(--y))}50%{transform:translateY(calc(var(--y) - 10px))}}
+.etiqueta-flutua{position:absolute;z-index:3;right:40px;bottom:30px;background:#fff;color:#1d1524;border-radius:18px;padding:12px 16px;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;box-shadow:0 18px 40px -16px rgba(29,21,36,.55)}
+.etiqueta-flutua span{width:34px;height:34px;border-radius:10px;background:var(--lima);display:grid;place-items:center}
+.etiqueta-flutua small{display:block;font-weight:500;color:#8a7f91;font-size:11px}
+
+/* faixa */
+.faixa{margin-top:28px;overflow:hidden;border-block:1px solid var(--borda);padding:14px 0;white-space:nowrap}
+.faixa div{display:inline-flex;gap:28px;animation:corre 38s linear infinite;font:700 15px Sora,sans-serif;color:var(--apoio);text-transform:uppercase;letter-spacing:1px}
+.faixa b{color:var(--roxo)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* ---------- filtros ---------- */
+.barra{position:sticky;top:64px;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.barra .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:12px}
+.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.filtros::-webkit-scrollbar{display:none}
+.filtro{flex:none;border:1px solid var(--borda);cursor:pointer;font-weight:600;font-size:13px;padding:10px 16px;border-radius:999px;background:var(--sup);transition:all .2s}
+.filtro:hover{border-color:var(--roxo)}
+.filtro[aria-pressed="true"]{background:#1d1524;border-color:#1d1524;color:#fff}
+.busca{position:relative;flex:none;width:250px}
+.busca input{width:100%;font:500 14px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--sup);border:1px solid var(--borda);border-radius:999px;padding:10px 14px 10px 38px;outline:none;transition:border-color .2s}
+.busca input:focus{border-color:var(--roxo)}
+.busca svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--apoio)}
+
+/* ---------- produtos ---------- */
+main{padding-bottom:40px}
+.secao{padding-top:44px}
+.secao-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
+.secao h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;letter-spacing:-1px;line-height:1.05}
+.secao-topo p{color:var(--apoio);font-size:13px;max-width:320px;text-align:right}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:12px;opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.card.vis{opacity:1;transform:none}
+.foto{position:relative;aspect-ratio:4/5;border-radius:var(--raio);overflow:hidden;background:var(--chip);cursor:zoom-in;border:0;padding:0;width:100%;display:block}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.foto .b{opacity:0}
+@media (hover:hover){.card:hover .foto .b{opacity:1}.card:hover .foto img{transform:scale(1.04)}}
+.preco{position:absolute;left:12px;top:12px;background:#fff;color:#1d1524;font:800 14px/1 Sora,sans-serif;padding:9px 12px;border-radius:999px;box-shadow:0 6px 16px -6px rgba(0,0,0,.35)}
+.preco small{font:600 10px "Plus Jakarta Sans",sans-serif;color:#8a7f91;margin-left:3px}
+.qtd{position:absolute;right:12px;bottom:12px;display:flex;gap:4px}
+.qtd i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.65);box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.qtd i:first-child{background:#fff;width:16px;border-radius:4px}
+.info{padding:0 4px;display:flex;flex-direction:column;gap:10px;flex:1}
+.info h3{font-size:16px;font-weight:700;letter-spacing:-.3px;line-height:1.25}
+.vars li em{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.5px;color:var(--roxo-tx);background:var(--sup);border-radius:999px;padding:2px 6px;margin-left:2px}
+.vars{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.vars li{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border-radius:999px;padding:5px 10px 5px 6px;font-size:12px;color:var(--texto);font-weight:500}
+.vars li b{color:var(--ink);font-weight:700}
+.vars li.grupo{background:none;padding:2px 0 0;width:100%;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--apoio)}
+.bola{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(29,21,36,.18)}
+.pedir{margin-top:auto;width:100%;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);padding:12px 16px;font-size:13px}
+.pedir:hover{background:var(--roxo);color:#fff;box-shadow:inset 0 0 0 1.5px var(--roxo)}
+.vazio{display:none;text-align:center;color:var(--apoio);padding:60px 0}
+
+/* ---------- pagamento ---------- */
+.pagamento{margin-top:64px;background:#1d1524;color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.pagamento::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(152,117,166,.55),transparent);left:-140px;top:-160px}
+.pagamento>*{position:relative}
+.pagamento h2{font-size:clamp(28px,3.6vw,42px);font-weight:700;letter-spacing:-1px;line-height:1.05}
+.pagamento p{color:rgba(255,255,255,.72);margin:14px 0 24px;max-width:380px}
+.formas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.forma{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px;font-weight:700;transition:background .2s}
+.forma:hover{background:rgba(152,117,166,.25)}
+.forma span{width:42px;height:42px;border-radius:12px;background:var(--roxo);display:grid;place-items:center}
+.forma svg{width:22px;height:22px}
+footer{padding:36px 0 90px;color:var(--apoio);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--borda);padding-top:24px}
+footer a{font-weight:700;color:var(--ink)}
+footer .wrap{align-items:center}
+.rodape-marca{display:flex;align-items:center;gap:14px}
+.rodape-marca img{height:64px;width:auto}
+
+/* ---------- visualizador ---------- */
+dialog{border:0;padding:16px;background:rgba(20,16,24,.94);width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}
+dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+dialog::backdrop{background:rgba(20,16,24,.6)}
+.vis-box{position:relative;width:100%;max-width:640px}
+.vis-box img{width:100%;max-height:78vh;object-fit:contain;border-radius:22px}
+.vis-box button,.vis-fechar{position:absolute;border:0;cursor:pointer;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);color:#fff;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.vis-fechar{top:16px;right:16px;position:fixed}
+.vis-box .ant{left:10px;top:50%;transform:translateY(-50%)}
+.vis-box .prox{right:10px;top:50%;transform:translateY(-50%)}
+.vis-box svg,.vis-fechar svg{width:20px;height:20px}
+.vis-leg{color:#fff;text-align:center;font:700 18px Sora,sans-serif}
+.vis-leg small{display:block;font:500 13px "Plus Jakarta Sans",sans-serif;color:rgba(255,255,255,.6);margin-top:2px}
+.vis-pontos{display:flex;gap:6px}
+.vis-pontos i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}
+.vis-pontos i.on{background:#fff}
+
+.flutua{position:fixed;right:16px;bottom:16px;z-index:50;height:56px;padding:0 20px 0 16px;border-radius:999px;background:#25d366;color:#fff;display:flex;align-items:center;gap:8px;font-weight:700;box-shadow:0 14px 30px -10px rgba(37,211,102,.7)}
+.flutua svg{width:26px;height:26px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+@media (max-width:1080px){
+  .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .capa-box{grid-template-columns:1fr;padding:40px 0 0 40px;min-height:0}
+  .capa-txt{padding-right:40px}
+  .fotos-capa{padding:20px 40px 56px 0}
+}
+@media (max-width:760px){
+  html{scroll-padding-top:170px}
+  .grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .capa-box{padding:32px 0 0 0;border-radius:26px}
+  .capa-txt{padding:0 22px}
+  .capa h1{letter-spacing:-1.5px}
+  .capa p{font-size:15px}
+  .fotos-capa{grid-template-columns:repeat(4,46%);overflow-x:auto;scroll-snap-type:x mandatory;padding:36px 22px 44px;gap:12px;scrollbar-width:none}
+  .fotos-capa::-webkit-scrollbar{display:none}
+  .fotos-capa figure{scroll-snap-align:start}
+  .etiqueta-flutua{display:none}
+  .barra .wrap{flex-direction:column;align-items:stretch;gap:8px}
+  .busca{width:100%}
+  .secao-topo p{display:none}
+  .info h3{font-size:14px}
+  .vars li{font-size:11px;padding:4px 8px 4px 5px}
+  .bola{width:12px;height:12px}
+  .pedir{padding:11px 10px;font-size:12px}
+  .preco{font-size:12px;padding:7px 10px;left:8px;top:8px}
+  .pagamento{grid-template-columns:1fr;padding:32px 22px;gap:8px}
+  .topo .btn span{display:none}
+  .topo .btn{padding:11px}
+  .flutua span{display:none}
+  .flutua{padding:0;width:56px;justify-content:center}
+}
+@media (max-width:400px){.formas{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Moça Fit - Moda Fitness"><img src="fotos/icone.png" alt=""><span class="logo-txt"><span>Moça <b>Fit</b></span><small>Moda Fitness</small></span></a>
+    <a class="btn btn-ink zap" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>63 9 9255-7847</span>
+    </a>
+  </div>
+</header>
+
+<section class="capa">
+  <div class="wrap">
+    <div class="capa-box">
+      <div class="capa-txt">
+        <span class="selo"><i></i>Coleção Dezembro 2026</span>
+        <h1>Moça Fit<em>Moda Fitness</em></h1>
+        <p>Treine com estilo: conjuntos, leggings, shorts e tops que vestem bem do treino ao dia a dia. Escolha sua peça e peça direto no WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn btn-roxo" href="#produtos">Ver peças
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-claro" href="https://instagram.com/mocafits" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            @mocafits</a>
+        </div>
+      </div>
+      <div class="fotos-capa">
+        <figure><img src="fotos/n33_0.webp" alt="Conjunto calça bicolor rosa e verde-limão"></figure>
+        <figure><img src="fotos/n19_0.webp" alt="Conjunto short coral"></figure>
+        <figure><img src="fotos/n38_0.webp" alt="Conjunto calça bicolor preto e rosa"></figure>
+        <figure><img src="fotos/d07_ph1.webp" alt="Jaqueta poliamida preta"></figure>
+      </div>
+      <div class="etiqueta-flutua">
+        <span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#1d1524" stroke-width="2.2"><path d="m12 3 9 9-9 9-9-9z"/></svg></span>
+        <div>Pix, dinheiro ou cartão<small>crédito e débito</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
+</section>
+
+<nav class="barra" aria-label="Categorias" id="produtos">
+  <div class="wrap">
+    <div class="filtros" id="filtros"></div>
+    <label class="busca">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar peça ou cor" aria-label="Buscar peça ou cor">
+    </label>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div id="secoes"></div>
+  <p class="vazio" id="vazio">Nenhuma peça encontrada. Tente outra cor ou nome.</p>
+
+  <section class="pagamento">
+    <div>
+      <h2>Escolheu? É só chamar.</h2>
+      <p>Mande o nome da peça, a cor e o tamanho no WhatsApp que a gente separa para você.</p>
+      <a class="btn btn-roxo zap" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Chamar no WhatsApp</a>
+    </div>
+    <div class="formas">
+      <div class="forma"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="m12 3 9 9-9 9-9-9z"/><path d="m8.5 12 3.5-3.5 3.5 3.5-3.5 3.5z"/></svg></span>Pix</div>
+      <div class="forma"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span>Dinheiro</div>
+      <div class="forma"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>Cartão de crédito</div>
+      <div class="forma"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M14 15h4"/></svg></span>Cartão de débito</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="rodape-marca"><img src="fotos/logo.png" alt="Moça Fit"> Moça Fit - Moda Fitness · Catálogo de dezembro 2026 · Peças sujeitas à disponibilidade</span>
+    <span><a class="zap" target="_blank" rel="noopener">63 9 9255-7847</a> · <a href="https://instagram.com/mocafits" target="_blank" rel="noopener">@mocafits</a></span>
+  </div>
+</footer>
+
+<a class="flutua zap" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  <span>Pedir agora</span>
+</a>
+
+<dialog id="vis">
+  <button class="vis-fechar" id="visFechar" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="vis-box">
+    <img id="visImg" alt="">
+    <button class="ant" id="visAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button class="prox" id="visProx" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 6 6 6-6 6"/></svg></button>
+  </div>
+  <div class="vis-pontos" id="visPontos"></div>
+  <p class="vis-leg" id="visLeg"></p>
+</dialog>
+
+<script>
+/* ======== DADOS DO CATÁLOGO — editar aqui ========
+   fotos: arquivos em fotos/ (a 1ª é a capa do card) · vars: [cor, "tamanhos separados por /", número fixo da cor] (U = único)
+   Peça/cor nova: use o próximo número livre (nunca reaproveite número de peça vendida).
+   {grupo:"..."} cria um subtítulo dentro do card · cada:true mostra "cada" ao lado do preço */
+const ZAP = "5563992557847";
+const CATEGORIAS = [
+  ["shorts",  "Shorts e Leggings",       "Shorts duplos, bermudas e leggings para todo tipo de treino."],
+  ["blusas",  "Blusas, Tops e Jaquetas", "Peças leves para combinar com o que você já tem."],
+  ["cshort",  "Conjuntos Short",         "Top + short, prontos para o treino."],
+  ["ccalca",  "Conjuntos Calça",         "Top + legging, incluindo os bicolores."],
+  ["macacao", "Macacões",                "Uma peça só, do aquecimento ao alongamento."]
+];
+const PECAS = [
+  {cat:"shorts", nome:"Short Duplo", preco:50, fotos:["n02_0","n02_1"], vars:[["Azul","M",1]]},
+  {cat:"shorts", nome:"Short Duplo Esportivo", preco:50, fotos:["n03_0","n04_0","n03_1","n04_1"], vars:[["Laranja","M",2],["Azul","M",3],["Preto","G",4]]},
+  {cat:"shorts", nome:"Short Duplo com Bolso Interno", preco:50, fotos:["n05_0","n06_0","n05_1","n06_1"], vars:[["Vermelho","M",5],["Verde","M",6]]},
+  {cat:"shorts", nome:"Short e Bermuda Avulsos", preco:50, fotos:["d08_s","n07_0"], vars:[
+      {grupo:"Short com bolso"},["Azul/Preto","M",7],["Azul Claro","G",8],
+      {grupo:"Bermuda"},["Cinza","M",9],["Roxo","GG",10]]},
+  {cat:"shorts", nome:"Leg Flare Avulsa", preco:50, fotos:["n09_0","d09_in0"], vars:[["Preto","M",11]]},
+
+  {cat:"blusas", nome:"Jaqueta Poliamida", preco:130, fotos:["d07_ph1","d07_in0"], vars:[["Preto","M/GG",12],["Azul Marinho","M",13],["Chocolate","M/G",14],["Roxo","M",15]]},
+  {cat:"blusas", nome:"Cropped", preco:45, fotos:["n12_0","d12_in0","d13_in0"], vars:[["Preto","U",16],["Rosa Bebê","U",17],["Terracota","U",18],["Azul Marinho","U",19],["Azul","U",20]]},
+  {cat:"blusas", nome:"Blusa Tule", preco:35, fotos:["n15_0","d16_in0","n18_0","n18_1"], vars:[["Lilás","U",21],["Preto","U",22],["Laranja","U",23],["Rosa","U",24]]},
+  {cat:"blusas", nome:"Cropped Tule", preco:35, fotos:["n14_0","n14_1"], vars:[["Verde Militar","U",25]]},
+  {cat:"blusas", nome:"Blusão", preco:50, fotos:["n13_0","n13_1"], vars:[["Preto","U",26]]},
+  {cat:"blusas", nome:"Top Avulso", preco:35, fotos:["d11_ph1","d11_in0"], vars:[["Branco","U",27],["Preto","U",28],["Vermelho","U",29],["Azul","U",30]]},
+  {cat:"blusas", nome:"Blusa Poliamida", preco:35, fotos:["d10_in0"], vars:[["Branco","U",31],["Preto","U",32]]},
+  {cat:"blusas", nome:"Regata Frente Única", preco:45, fotos:["d17_in1"], vars:[["Pink","U",33],["Preto","U",34]]},
+  {cat:"blusas", nome:"Regata", preco:45, fotos:["d18_r"], vars:[["Azul","U",35],["Azul Marinho","U",36]]},
+  {cat:"blusas", nome:"T-Shirt", preco:45, fotos:["d17_in0","d18_t"], vars:[["Azul Claro","U",37],["Vinho","U",38],["Preto","U",39],["Lilás","U",40],["Vermelho","U",41]]},
+
+  {cat:"cshort", nome:"Conjunto Short", preco:120, fotos:["n19_0","n19_1"], vars:[["Verde","M",42]]},
+  {cat:"cshort", nome:"Conjunto Frente Única", preco:120, fotos:["n20_0","n20_1"], vars:[["Preto","M",43],["Vermelho","M",44]]},
+  {cat:"cshort", nome:"Conjunto Short", preco:80, fotos:["n21_0","n21_1"], vars:[["Rosa","GG",45]]},
+  {cat:"cshort", nome:"Conjunto Short", preco:100, fotos:["n22_0","n22_1"], vars:[["Preto","M",46],["Vermelho","M",47]]},
+  {cat:"cshort", nome:"Conjunto Short", preco:120, fotos:["n23_0","n23_1"], vars:[["Preto","GG",48]]},
+  {cat:"cshort", nome:"Conjunto Short Frente Única", preco:120, fotos:["n25_0","n25_1"], vars:[["Cinza com Off","M",49]]},
+  {cat:"cshort", nome:"Conjunto Short Duplo", preco:120, fotos:["d27_ph1","d27_in0"], vars:[["Rosa Claro com Azul Claro","M",50]]},
+  {cat:"cshort", nome:"Conjunto Poliamida Canelado", preco:120, fotos:["d22_ph1","d22_in0"], vars:[["Verde","G",51],["Azul Claro","M",52],["Rosa","M",53]]},
+
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n33_0","n33_1"], vars:[["Rosa com Preto","M",54]]},
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n38_0","n38_1"], vars:[["Azul com Roxo","G",55]]},
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n35_0","n35_1"], vars:[["Terracota com Rosa","M",56],["Rosa com Preto","M",57]]},
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n26_0","n26_1"], vars:[["Roxo com Roxo Claro","G",58],["Marrom com Rosê","G",59]]},
+  {cat:"ccalca", nome:"Conjunto Calça", preco:130, fotos:["n29_0","n29_1"], vars:[["Vinho","M",60],["Vinho/Preto","GG",61],["Preto","G",62]]},
+  {cat:"ccalca", nome:"Conjunto Calça", preco:120, fotos:["n30_0","n30_1"], vars:[["Vinho","GG",63]]},
+  {cat:"ccalca", nome:"Conjunto Poliamida Canelado", preco:130, fotos:["d34_ph1","d34_in0"], vars:[["Preto","G",64],["Verde","G",65]]},
+  {cat:"ccalca", nome:"Conjunto Insp. Lupo", preco:160, fotos:["n28_0","n28_1"], vars:[["Marrom Claro","G",66]]},
+
+  {cat:"macacao", nome:"Macacão", preco:150, fotos:["n27_0"], vars:[["Preto","G",67]]},
+  {cat:"macacao", nome:"Macaquinho", preco:130, fotos:["d30_a","d30_b"], vars:[["Preto","U",68],["Roxo","U",69],["Vinho","U",70]]}
+];
+/* cores das bolinhas ("X com Y" e "X/Y" viram meio a meio) */
+const CORES = {"azul":"#5B8FD6","azul claro":"#9CC7E8","azul marinho":"#1F2E5C","preto":"#1B1B1B","branco":"#FFFFFF","laranja":"#F26A21",
+  "vermelho":"#C8202B","verde":"#1F8A5B","verde militar":"#55603A","roxo":"#6A2C91","roxo claro":"#B79AD6","lilás":"#B79AE0","rosa":"#E26A9A","pink":"#D6228A",
+  "rosa bebê":"#F6C6D6","rosa claro":"#F5B7A3","rosê":"#D9A3A0","terracota":"#B5502C","chocolate":"#4E2E22","marrom":"#5A3A2C","marrom claro":"#8A6440",
+  "cinza":"#8C9196","off":"#EFE8DA","vinho":"#7A1630"};
+
+/* ======== montagem ======== */
+const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const zapLink = t => `https://wa.me/${ZAP}?text=${encodeURIComponent(t)}`;
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const foto = f => `fotos/${f}.webp`;
+function bola(nome){
+  const p = nome.toLowerCase().split(/ com |\//).map(x => CORES[x.trim()]);
+  const a = p[0] || "#C9BFD0", b = p[1];
+  return `<span class="bola" style="background:${b ? `linear-gradient(135deg,${a} 50%,${b} 50%)` : a}"></span>`;
+}
+const tam = t => t.split("/").map(x => x === "U" ? "Único" : x).join(" · ");
+/* Cada cor de cada peça tem um número fixo (3º item de vars). SKU = MF-<número>-<tamanho>, ex.: MF-047-M (U = UN) */
+const n3 = n => String(n).padStart(3, "0");
+const sku = (num, t) => `MF-${n3(num)}-${t === "U" ? "UN" : t}`;
+
+document.querySelectorAll(".zap").forEach(a => a.href = zapLink("Olá! Vi o catálogo da Moça Fit e queria tirar uma dúvida."));
+const f = document.getElementById("faixa");
+const itensFaixa = ["Conjuntos","Leggings","Shorts duplos","Tops","Jaquetas","Macacões","Pix e cartão"].map(t => `<span>${t}</span><b>✦</b>`).join("");
+f.innerHTML = itensFaixa + itensFaixa;
+
+const filtros = document.getElementById("filtros");
+let catAtual = "todas";
+[["todas","Tudo"], ...CATEGORIAS].forEach(([id,nome],i) => {
+  const b = document.createElement("button");
+  b.className = "filtro"; b.textContent = nome; b.setAttribute("aria-pressed", i===0);
+  b.onclick = () => { filtros.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x===b)); catAtual = id; render();
+    document.getElementById("produtos").scrollIntoView({behavior:"smooth"}); };
+  filtros.appendChild(b);
+});
+
+const secoes = document.getElementById("secoes");
+function card(p, idx){
+  const vars = p.vars.map(v => v.grupo ? `<li class="grupo">${esc(v.grupo)}</li>` :
+    `<li>${bola(v[0])}${esc(v[0])} <b>${tam(v[1])}</b><em>${n3(v[2])}</em></li>`).join("");
+  const msg = `Olá! Tenho interesse no(a) ${p.nome} (${brl(p.preco)}) do catálogo da Moça Fit. Código da cor que eu quero: `;
+  return `<article class="card">
+    <button class="foto" data-idx="${idx}" aria-label="Ver fotos de ${esc(p.nome)}">
+      <img src="${foto(p.fotos[0])}" alt="${esc(p.nome)}" loading="lazy">
+      ${p.fotos[1] ? `<img class="b" src="${foto(p.fotos[1])}" alt="" loading="lazy">` : ""}
+      <span class="preco">${brl(p.preco)}${p.cada ? "<small>cada</small>" : ""}</span>
+      ${p.fotos.length > 1 ? `<span class="qtd">${p.fotos.map(() => "<i></i>").join("")}</span>` : ""}
+    </button>
+    <div class="info">
+      <h3>${esc(p.nome)}</h3>
+      <ul class="vars">${vars}</ul>
+      <a class="btn pedir" href="${zapLink(msg)}" target="_blank" rel="noopener">Quero essa</a>
+    </div>
+  </article>`;
+}
+const obs = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => {
+  if(e.isIntersecting){ e.target.classList.add("vis"); obs.unobserve(e.target); } }), {rootMargin:"0px 0px -40px 0px"}) : null;
+function render(){
+  const q = document.getElementById("busca").value.trim().toLowerCase();
+  let total = 0;
+  secoes.innerHTML = CATEGORIAS.filter(([id]) => catAtual==="todas" || catAtual===id).map(([id,nome,desc]) => {
+    const itens = PECAS.map((p,i) => [p,i]).filter(([p]) => p.cat===id &&
+      (!q || (p.nome + " " + p.vars.map(v => v.grupo ? "" : v[0] + " " + n3(v[2])).join(" ")).toLowerCase().includes(q)));
+    total += itens.length;
+    if(!itens.length) return "";
+    return `<section class="secao" id="${id}">
+      <div class="secao-topo"><h2>${nome}</h2><p>${desc}</p></div>
+      <div class="grade">${itens.map(([p,i]) => card(p,i)).join("")}</div></section>`;
+  }).join("");
+  document.getElementById("vazio").style.display = total ? "none" : "block";
+  secoes.querySelectorAll(".card").forEach((c,k) => { c.style.transitionDelay = `${(k%4)*70}ms`; obs ? obs.observe(c) : c.classList.add("vis"); });
+}
+document.getElementById("busca").addEventListener("input", render);
+render();
+
+/* visualizador */
+const vis = document.getElementById("vis"), visImg = document.getElementById("visImg");
+let atual = null, fi = 0;
+function mostra(){
+  visImg.src = foto(atual.fotos[fi]); visImg.alt = atual.nome;
+  document.getElementById("visLeg").innerHTML = `${esc(atual.nome)}<small>${brl(atual.preco)}${atual.cada ? " cada" : ""}</small>`;
+  document.getElementById("visPontos").innerHTML = atual.fotos.length > 1 ? atual.fotos.map((_,k) => `<i class="${k===fi?"on":""}"></i>`).join("") : "";
+  document.getElementById("visAnt").style.display = document.getElementById("visProx").style.display = atual.fotos.length > 1 ? "grid" : "none";
+}
+const passo = d => { fi = (fi + d + atual.fotos.length) % atual.fotos.length; mostra(); };
+secoes.addEventListener("click", e => { const b = e.target.closest(".foto"); if(!b) return; atual = PECAS[+b.dataset.idx]; fi = 0; mostra(); vis.showModal(); });
+document.getElementById("visFechar").onclick = () => vis.close();
+document.getElementById("visAnt").onclick = () => passo(-1);
+document.getElementById("visProx").onclick = () => passo(1);
+vis.addEventListener("click", e => { if(e.target === vis) vis.close(); });
+vis.addEventListener("keydown", e => { if(e.key==="ArrowLeft") passo(-1); if(e.key==="ArrowRight") passo(1); });
+let tx = null; vis.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive:true});
+vis.addEventListener("touchend", e => { if(tx===null) return; const d = e.changedTouches[0].clientX - tx; if(Math.abs(d) > 40) passo(d < 0 ? 1 : -1); tx = null; });
+</script>
+</body>
+</html>
