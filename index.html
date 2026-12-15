@@ -468,7 +468,7 @@ function card(p, idx){
     <div class="info">
       <h3>${esc(p.nome)}</h3>
       <ul class="vars" role="radiogroup" aria-label="Escolha cor e tamanho">${vars}</ul>
-      <p class="dica">${total > 1 ? "Toque para escolher cor e tamanho" : "Disponível"}</p>
+      <p class="dica">Toque para escolher cor e tamanho</p>
       <a class="btn pedir" href="#" data-idx="${idx}" target="_blank" rel="noopener">Quero essa</a>
     </div>
   </article>`;
@@ -488,7 +488,6 @@ function render(){
       <div class="grade">${itens.map(([p,i]) => card(p,i)).join("")}</div></section>`;
   }).join("");
   document.getElementById("vazio").style.display = total ? "none" : "block";
-  secoes.querySelectorAll(".card").forEach(c => { const o = c.querySelectorAll(".opcao"); if (o.length === 1) escolhe(o[0]); });
   secoes.querySelectorAll(".card").forEach((c,k) => { c.style.transitionDelay = `${(k%4)*70}ms`; obs ? obs.observe(c) : c.classList.add("vis"); });
 }
 document.getElementById("busca").addEventListener("input", render);
