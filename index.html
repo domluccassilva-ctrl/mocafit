@@ -207,6 +207,51 @@ dialog::backdrop{background:rgba(20,16,24,.6)}
 
 .flutua{position:fixed;right:16px;bottom:16px;z-index:50;height:56px;padding:0 20px 0 16px;border-radius:999px;background:#25d366;color:#fff;display:flex;align-items:center;gap:8px;font-weight:700;box-shadow:0 14px 30px -10px rgba(37,211,102,.7)}
 .flutua svg{width:26px;height:26px}
+.flutua[hidden]{display:none}
+
+/* ---------- sacola ---------- */
+.opcao .mais{display:grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--sup);color:var(--roxo-tx);font-size:13px;font-weight:800;line-height:1;margin-left:2px;transition:transform .35s cubic-bezier(.34,1.8,.5,1)}
+.opcao[aria-checked="true"] .mais{background:#fff;color:var(--roxo);transform:rotate(45deg)}
+.pedir.tem{background:var(--roxo);color:#fff;box-shadow:none}
+.barra-sac{position:fixed;left:50%;bottom:16px;z-index:60;transform:translate(-50%,140%);display:flex;align-items:center;gap:14px;
+  background:#1d1524;color:#fff;border:0;border-radius:999px;padding:8px 8px 8px 18px;cursor:pointer;font:600 14px "Plus Jakarta Sans",sans-serif;
+  box-shadow:0 18px 40px -14px rgba(29,21,36,.7);transition:transform .55s cubic-bezier(.34,1.5,.5,1);width:max-content;max-width:calc(100vw - 24px)}
+.barra-sac.on{transform:translate(-50%,0)}
+body:has(.barra-sac.on){padding-bottom:90px}
+.barra-sac .ic-sac{position:relative;width:24px;height:24px}
+.barra-sac .ic-sac svg{width:24px;height:24px}
+.barra-sac .qt{position:absolute;top:-7px;right:-9px;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--lima);color:#1d1524;font-size:11px;font-weight:800;display:grid;place-items:center}
+.barra-sac .tot{font:700 15px Sora,sans-serif;white-space:nowrap}
+.barra-sac .tot small{display:block;font:500 11px "Plus Jakarta Sans",sans-serif;color:rgba(255,255,255,.6)}
+.barra-sac .ver{background:var(--roxo);border-radius:999px;padding:12px 18px;font-weight:700;white-space:nowrap}
+.barra-sac.pula .ic-sac{animation:pula .6s cubic-bezier(.3,.7,.3,1)}
+@keyframes pula{0%{transform:scale(1)}30%{transform:scale(1.35,.8)}55%{transform:scale(.88,1.15)}75%{transform:scale(1.06,.96)}100%{transform:scale(1)}}
+dialog#sacola{padding:0;background:transparent;justify-content:flex-end}
+dialog#sacola[open]{align-items:stretch}
+.sac-box{background:var(--sup);color:var(--ink);width:100%;max-width:460px;margin:0 auto;border-radius:28px 28px 0 0;max-height:88dvh;display:flex;flex-direction:column;
+  animation:sobe .45s cubic-bezier(.34,1.3,.5,1)}
+@keyframes sobe{from{transform:translateY(100%)}to{transform:none}}
+.sac-topo{display:flex;align-items:center;justify-content:space-between;padding:22px 22px 12px}
+.sac-topo h2{font:800 22px Sora,sans-serif}
+.sac-topo button{border:0;background:var(--chip);color:var(--ink);width:38px;height:38px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.sac-topo svg{width:18px;height:18px}
+.sac-lista{list-style:none;overflow-y:auto;padding:0 22px;display:flex;flex-direction:column;gap:10px}
+.sac-item{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;background:var(--chip);border-radius:18px;padding:8px 10px 8px 8px;animation:entra .3s ease}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sac-item img{width:56px;height:70px;object-fit:cover;border-radius:12px}
+.sac-item b{display:block;font:700 14px Sora,sans-serif;color:var(--ink)}
+.sac-item span{display:block;font-size:12px;color:var(--texto);margin-top:2px}
+.sac-item em{font-style:normal;font-size:10px;font-weight:700;color:var(--roxo-tx)}
+.sac-item .dir{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.sac-item .dir strong{font:700 14px Sora,sans-serif;white-space:nowrap}
+.sac-item .tira{border:0;background:transparent;color:var(--apoio);font:600 12px "Plus Jakarta Sans",sans-serif;cursor:pointer;padding:2px 0;text-decoration:underline}
+.sac-pe{padding:16px 22px 22px;border-top:1px solid var(--borda);margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.sac-total{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--texto)}
+.sac-total strong{font:800 24px Sora,sans-serif;color:var(--ink)}
+.sac-enviar{display:flex;align-items:center;justify-content:center;gap:10px;background:#25d366;color:#fff;border-radius:999px;padding:16px;font-weight:700;font-size:15px}
+.sac-enviar svg{width:22px;height:22px}
+.sac-limpar{border:0;background:transparent;color:var(--apoio);font:600 13px "Plus Jakarta Sans",sans-serif;cursor:pointer;padding:6px}
+.sac-vazia{padding:30px 22px;text-align:center;color:var(--apoio)}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
 @media (max-width:1080px){
@@ -231,6 +276,7 @@ dialog::backdrop{background:rgba(20,16,24,.6)}
   .secao-topo p{display:none}
   .info h3{font-size:14px}
   .opcao{font-size:11px;padding:5px 8px 5px 5px}
+  .opcao .mais{display:none}
   .bola{width:12px;height:12px}
   .pedir{padding:11px 10px;font-size:12px}
   .preco{font-size:12px;padding:7px 10px;left:8px;top:8px}
@@ -335,6 +381,24 @@ dialog::backdrop{background:rgba(20,16,24,.6)}
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
   <span>Pedir agora</span>
 </a>
+
+<button class="barra-sac" id="barraSac" type="button" aria-label="Ver minha sacola">
+  <span class="ic-sac"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i class="qt" id="sacQt">0</i></span>
+  <span class="tot" id="sacTot">R$ 0,00<small>na sacola</small></span>
+  <span class="ver">Ver pedido</span>
+</button>
+
+<dialog id="sacola" aria-label="Minha sacola">
+  <div class="sac-box">
+    <div class="sac-topo"><h2>Minha sacola</h2><button id="sacFechar" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <ul class="sac-lista" id="sacLista"></ul>
+    <div class="sac-pe">
+      <div class="sac-total"><span id="sacQtTxt">0 peças</span><strong id="sacTotal">R$ 0,00</strong></div>
+      <a class="sac-enviar" id="sacEnviar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Enviar pedido no WhatsApp</a>
+      <button class="sac-limpar" id="sacLimpar" type="button">Esvaziar sacola</button>
+    </div>
+  </div>
+</dialog>
 
 <dialog id="vis">
   <button class="vis-fechar" id="visFechar" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -448,6 +512,12 @@ let catAtual = "todas";
   filtros.appendChild(b);
 });
 
+/* sacola: SKU -> item escolhido; fica salva neste aparelho */
+const sacola = new Map();
+const skusValidos = new Set();
+PECAS.forEach((p, idx) => p.vars.forEach(v => { if (!v.grupo) v[1].split("/").forEach(t => skusValidos.add(sku(v[2], t))); }));
+try { (JSON.parse(localStorage.getItem("mocafit-sacola")) || []).forEach(it => { if (skusValidos.has(it.sku) && PECAS[it.idx]) sacola.set(it.sku, it); }); } catch(e) {}
+
 const secoes = document.getElementById("secoes");
 function card(p, idx){
   // uma opção clicável por cor + tamanho
@@ -455,7 +525,8 @@ function card(p, idx){
   const vars = p.vars.map(v => {
     if (v.grupo) { grupo = v.grupo; return `<li class="grupo">${esc(v.grupo)}</li>`; }
     return v[1].split("/").map(t => { total++;
-      return `<li><button type="button" class="opcao" role="radio" aria-checked="false" data-cor="${esc(v[0])}" data-tam="${t}" data-num="${v[2]}" data-grupo="${esc(grupo)}">${bola(v[0])}${esc(v[0])} <b>${tam(t)}</b><em>${n3(v[2])}</em></button></li>`;
+      const cod = sku(v[2], t);
+      return `<li><button type="button" class="opcao" role="checkbox" aria-checked="${sacola.has(cod)}" data-sku="${cod}" data-idx="${idx}" data-cor="${esc(v[0])}" data-tam="${t}" data-grupo="${esc(grupo)}">${bola(v[0])}${esc(v[0])} <b>${tam(t)}</b><em>${n3(v[2])}</em><i class="mais">+</i></button></li>`;
     }).join("");
   }).join("");
   return `<article class="card">
@@ -467,9 +538,9 @@ function card(p, idx){
     </button>
     <div class="info">
       <h3>${esc(p.nome)}</h3>
-      <ul class="vars" role="radiogroup" aria-label="Escolha cor e tamanho">${vars}</ul>
+      <ul class="vars" role="group" aria-label="Escolha cor e tamanho">${vars}</ul>
       <p class="dica">Toque para escolher cor e tamanho</p>
-      <a class="btn pedir" href="#" data-idx="${idx}" target="_blank" rel="noopener">Quero essa</a>
+      <button type="button" class="btn pedir" data-idx="${idx}">Adicionar à sacola</button>
     </div>
   </article>`;
 }
@@ -488,6 +559,7 @@ function render(){
       <div class="grade">${itens.map(([p,i]) => card(p,i)).join("")}</div></section>`;
   }).join("");
   document.getElementById("vazio").style.display = total ? "none" : "block";
+  secoes.querySelectorAll(".card").forEach(atualizaCard);
   secoes.querySelectorAll(".card").forEach((c,k) => { c.style.transitionDelay = `${(k%4)*70}ms`; obs ? obs.observe(c) : c.classList.add("vis"); });
 }
 document.getElementById("busca").addEventListener("input", render);
@@ -503,37 +575,74 @@ function mostra(){
   document.getElementById("visAnt").style.display = document.getElementById("visProx").style.display = atual.fotos.length > 1 ? "grid" : "none";
 }
 const passo = d => { fi = (fi + d + atual.fotos.length) % atual.fotos.length; mostra(); };
-/* escolha de cor + tamanho e pedido no WhatsApp */
-function limpa(card){
-  card.querySelectorAll(".opcao").forEach(o => o.setAttribute("aria-checked", "false"));
-  const btn = card.querySelector(".pedir");
-  btn.href = "#"; btn.classList.remove("pronto"); btn.textContent = "Quero essa";
-  const dica = card.querySelector(".dica"); dica.className = "dica"; dica.textContent = "Toque para escolher cor e tamanho";
+/* sacola: marcar várias opções, somar e enviar tudo no WhatsApp */
+const barraSac = document.getElementById("barraSac"), dlgSac = document.getElementById("sacola");
+const plural = n => `${n} ${n === 1 ? "peça" : "peças"}`;
+function salvaSacola(){ try { localStorage.setItem("mocafit-sacola", JSON.stringify([...sacola.values()])); } catch(e) {} }
+function atualizaCard(card){
+  const ops = [...card.querySelectorAll(".opcao")];
+  ops.forEach(o => o.setAttribute("aria-checked", sacola.has(o.dataset.sku)));
+  const n = ops.filter(o => sacola.has(o.dataset.sku)).length;
+  const btn = card.querySelector(".pedir"), dica = card.querySelector(".dica");
+  btn.classList.toggle("tem", n > 0);
+  btn.textContent = n ? `✓ ${n} na sacola · Ver` : "Adicionar à sacola";
+  dica.className = n ? "dica ok" : "dica";
+  dica.textContent = n ? "✓ Na sacola. Toque de novo para tirar" : "Toque para escolher cor e tamanho";
 }
-function escolhe(op){
-  const card = op.closest(".card");
-  // tocar de novo na opção já marcada desfaz a seleção
-  if (op.getAttribute("aria-checked") === "true") { limpa(card); return; }
-  card.querySelectorAll(".opcao").forEach(o => o.setAttribute("aria-checked", o === op));
-  const p = PECAS[+card.querySelector(".pedir").dataset.idx], d = op.dataset;
-  const peca = p.nome + (d.grupo ? ` (${d.grupo})` : "");
-  const tamTxt = d.tam === "U" ? "tamanho único" : `tamanho ${d.tam}`;
-  const msg = `Olá! Quero esta peça do catálogo da Moça Fit:\n• ${peca}\n• Cor: ${d.cor}\n• ${tamTxt[0].toUpperCase() + tamTxt.slice(1)}\n• Código: ${sku(+d.num, d.tam)}\n• Valor: ${brl(p.preco)}`;
-  const btn = card.querySelector(".pedir");
-  btn.href = zapLink(msg); btn.classList.add("pronto");
-  btn.textContent = `Quero ${d.cor} ${d.tam === "U" ? "· Único" : "· " + d.tam}`;
-  const dica = card.querySelector(".dica"); dica.className = "dica ok"; dica.textContent = `Selecionado: ${d.cor}, ${tamTxt}`;
+function mensagem(){
+  const itens = [...sacola.values()];
+  const total = itens.reduce((s, it) => s + PECAS[it.idx].preco, 0);
+  const linhas = itens.map((it, k) => {
+    const p = PECAS[it.idx];
+    return `${k + 1}. ${p.nome}${it.grupo ? ` (${it.grupo})` : ""}\n   Cor: ${it.cor} · Tam: ${it.tam === "U" ? "Único" : it.tam}\n   Código: ${it.sku} · ${brl(p.preco)}`;
+  });
+  return `Olá! Quero fazer este pedido do catálogo da Moça Fit:\n\n${linhas.join("\n\n")}\n\nTotal: ${brl(total)} (${plural(itens.length)})`;
+}
+function atualizaSacola(pular){
+  const itens = [...sacola.values()];
+  const total = itens.reduce((s, it) => s + PECAS[it.idx].preco, 0);
+  document.getElementById("sacQt").textContent = itens.length;
+  document.getElementById("sacTot").innerHTML = `${brl(total)}<small>${plural(itens.length)} na sacola</small>`;
+  barraSac.classList.toggle("on", itens.length > 0);
+  document.querySelectorAll(".flutua").forEach(f => f.hidden = itens.length > 0);
+  if (pular) { barraSac.classList.remove("pula"); void barraSac.offsetWidth; barraSac.classList.add("pula"); }
+  document.getElementById("sacQtTxt").textContent = plural(itens.length);
+  document.getElementById("sacTotal").textContent = brl(total);
+  document.getElementById("sacLista").innerHTML = itens.length ? itens.map(it => {
+    const p = PECAS[it.idx];
+    return `<li class="sac-item"><img src="${foto(p.fotos[0])}" alt="">
+      <div><b>${esc(p.nome)}</b><span>${esc(it.grupo ? it.grupo + " · " : "")}${esc(it.cor)} · ${it.tam === "U" ? "Único" : "Tam " + it.tam}</span><em>${it.sku}</em></div>
+      <div class="dir"><strong>${brl(p.preco)}</strong><button type="button" class="tira" data-sku="${it.sku}">Remover</button></div></li>`;
+  }).join("") : `<li class="sac-vazia">Sua sacola está vazia.</li>`;
+  const enviar = document.getElementById("sacEnviar");
+  enviar.href = itens.length ? zapLink(mensagem()) : "#";
+  enviar.style.display = document.getElementById("sacLimpar").style.display = itens.length ? "" : "none";
+  salvaSacola();
+}
+function alterna(op){
+  const d = op.dataset;
+  if (sacola.has(d.sku)) sacola.delete(d.sku);
+  else sacola.set(d.sku, { sku: d.sku, idx: +d.idx, cor: d.cor, tam: d.tam, grupo: d.grupo });
+  atualizaCard(op.closest(".card")); atualizaSacola(sacola.has(d.sku));
 }
 secoes.addEventListener("click", e => {
-  const op = e.target.closest(".opcao"); if (op) { escolhe(op); return; }
-  const btn = e.target.closest(".pedir");
-  if (btn && !btn.classList.contains("pronto")) {
-    e.preventDefault();
-    const card = btn.closest(".card"), vars = card.querySelector(".vars"), dica = card.querySelector(".dica");
-    dica.className = "dica erro"; dica.textContent = "Escolha a cor e o tamanho primeiro";
-    vars.classList.remove("treme"); void vars.offsetWidth; vars.classList.add("treme");
-  }
+  const op = e.target.closest(".opcao"); if (op) { alterna(op); return; }
+  const btn = e.target.closest(".pedir"); if (!btn) return;
+  if (btn.classList.contains("tem")) { dlgSac.showModal(); return; }
+  const card = btn.closest(".card"), vars = card.querySelector(".vars"), dica = card.querySelector(".dica");
+  dica.className = "dica erro"; dica.textContent = "Escolha a cor e o tamanho acima";
+  vars.classList.remove("treme"); void vars.offsetWidth; vars.classList.add("treme");
 });
+barraSac.addEventListener("click", () => dlgSac.showModal());
+barraSac.addEventListener("animationend", () => barraSac.classList.remove("pula"));
+document.getElementById("sacFechar").onclick = () => dlgSac.close();
+dlgSac.addEventListener("click", e => { if (e.target === dlgSac) dlgSac.close(); });
+document.getElementById("sacLista").addEventListener("click", e => {
+  const b = e.target.closest(".tira"); if (!b) return;
+  sacola.delete(b.dataset.sku); atualizaSacola(false); secoes.querySelectorAll(".card").forEach(atualizaCard);
+});
+document.getElementById("sacLimpar").onclick = () => { sacola.clear(); atualizaSacola(false); secoes.querySelectorAll(".card").forEach(atualizaCard); dlgSac.close(); };
+atualizaSacola(false);
 secoes.addEventListener("click", e => { const b = e.target.closest(".foto"); if(!b) return; atual = PECAS[+b.dataset.idx]; fi = 0; mostra(); vis.showModal(); });
 document.getElementById("visFechar").onclick = () => vis.close();
 document.getElementById("visAnt").onclick = () => passo(-1);
