@@ -425,51 +425,55 @@ const CATEGORIAS = [
   ["macacao", "Macacões",                "Uma peça só, do aquecimento ao alongamento."]
 ];
 const PECAS = [
-  {cat:"shorts", nome:"Short Duplo", preco:50, fotos:["n02_0","n02_1"], vars:[["Azul","M",1]]},
-  {cat:"shorts", nome:"Short Duplo Esportivo", preco:50, fotos:["n03_0","n04_0","n03_1","n04_1"], vars:[["Laranja","M",2],["Azul","M",3],["Preto","G",4]]},
-  {cat:"shorts", nome:"Short Duplo com Bolso Interno", preco:50, fotos:["n05_0","n06_0","n05_1","n06_1"], vars:[["Vermelho","M",5],["Verde","M",6]]},
-  {cat:"shorts", nome:"Short e Bermuda Avulsos", preco:50, fotos:["d08_s","n07_0"], vars:[
-      {grupo:"Short com bolso"},["Azul/Preto","M",7],["Azul Claro","G",8],
-      {grupo:"Bermuda"},["Cinza","M",9],["Roxo","GG",10]]},
-  {cat:"shorts", nome:"Leg Flare Avulsa", preco:50, fotos:["n09_0","d09_in0"], vars:[["Preto","M",11]]},
+  {cat:"shorts", nome:"Short Duplo", preco:50, fotos:["n03_0","n06_0","j_sd_laranja","j_sd_verde2","j_sd_azulescuro","j_sd_alo","j_sd_preto"], vars:[["Azul Escuro","M",98],["Verde","M",6,{M:2}],["Laranja","M",2],["Azul Claro","M",1],["Preto","G",4]]},
+  {cat:"shorts", nome:"Legging Flare", preco:50, fotos:["n09_0","j_flare_roxo","j_flare_azul","j_flare_preto"], vars:[["Roxo","M/G",108],["Azul","G",109],["Preto","G",11]]},
+  {cat:"shorts", nome:"Legging com Bolso", preco:50, fotos:["j_legb_verdeagua","j_legb_preto","j_legb_vinho","j_legb_roxo","j_legb_marrom"], vars:[["Preto","M/GG",110,{M:2}],["Vinho","M/GG",111],["Roxo","GG",112],["Marrom","M",113,{M:2}],["Verde Água","M",114]]},
+  {cat:"shorts", nome:"Legging sem Bolso", preco:50, fotos:["j_leg_vermelho","j_leg_azul","j_leg_roxo"], vars:[["Vermelho","G",105],["Azul","G",106],["Roxo","G",107]]},
+  {cat:"shorts", nome:"Short com Bolso", preco:50, fotos:["j_sb_rosa","j_sb_azul","j_sb_marrom","j_sb_roxo"], vars:[["Marrom","M",101],["Azul","M",102],["Rosa","M",103],["Roxo","M",104]]},
+  {cat:"shorts", nome:"Bermuda com Bolso", preco:50, fotos:["j_bermb_verdeagua","j_bermb_vinho","j_bermb_cinza"], vars:[["Cinza","M",9],["Vinho","GG",99],["Verde Água","GG",100]]},
+  {cat:"shorts", nome:"Bermuda sem Bolso", preco:50, fotos:["j_berm_roxo"], vars:[["Roxo","GG",10]]},
 
-  {cat:"blusas", nome:"Jaqueta Poliamida", preco:130, fotos:["d07_ph1","d07_in0"], vars:[["Preto","M/GG",12],["Azul Marinho","M",13],["Chocolate","M/G",14],["Roxo","M",15]]},
-  {cat:"blusas", nome:"Cropped", preco:45, fotos:["n12_0","d12_in0","d13_in0"], vars:[["Preto","U",16],["Rosa Bebê","U",17],["Terracota","U",18],["Azul Marinho","U",19],["Azul","U",20]]},
-  {cat:"blusas", nome:"Blusa Tule", preco:35, fotos:["n15_0","d16_in0","n18_0","n18_1"], vars:[["Lilás","U",21],["Preto","U",22],["Laranja","U",23],["Rosa","U",24]]},
-  {cat:"blusas", nome:"Cropped Tule", preco:35, fotos:["n14_0","n14_1"], vars:[["Verde Militar","U",25]]},
+
+  {cat:"blusas", nome:"Jaqueta Poliamida", preco:130, fotos:["d07_ph1","d07_in0"], vars:[["Preto","G",12],["Azul Marinho","M",13],["Chocolate","M",14]]},
+  {cat:"blusas", nome:"Blusa Arrastão", preco:35, fotos:["j_arrastao_roxo","j_arrastao_preto","j_arrastao_verde"], vars:[["Roxo","M",72],["Preto","M",73],["Verde","G",74]]},
+  {cat:"blusas", nome:"Regata Arrastão", preco:35, fotos:["j_regarr_rosa","j_regarr_marrom","j_regarr_azul"], vars:[["Marrom","M",75],["Rosa","M",76],["Azul Escuro","M",77]]},
+  {cat:"blusas", nome:"Blusa Longline", preco:35, fotos:["j_long_azulclaro","j_long_vermelho","j_long_verde","j_long_branco","j_long_vinho","j_long_azul","j_long_terracota","j_long_marrom"], vars:[["Vermelho","M/G",78],["Branco","M/G",79],["Verde","M",80],["Azul","M",81],["Vinho","M",82],["Azul","G",83],["Terracota","G",84],["Marrom","G",85]]},
+  {cat:"blusas", nome:"T-Shirt Poliamida", preco:45, fotos:["j_tpoli_amarelo","j_tpoli_vinho","j_tpoli_azul","j_tpoli_preto","j_tpoli_marrom"], vars:[["Vinho","M/G",92],["Azul Escuro","M",93],["Preto","M",94],["Marrom","M",95],["Amarelo Manteiga","M",96]]},
+  {cat:"blusas", nome:"T-Shirt", preco:45, fotos:["j_tshirt_azul","j_tshirt_vinho","j_tshirt_preto"], vars:[["Azul","U",37],["Vinho","U",38],["Preto Alo","U",39],["Preto Adidas","U",97]]},
+  {cat:"blusas", nome:"Blusa de Tule", preco:35, fotos:["j_tule_rosa","j_tule_preto"], vars:[["Rosa","U",24],["Preto","U",22]]},
+  {cat:"blusas", nome:"Regata", preco:45, fotos:["j_regata_laranja","j_regata_rose"], vars:[["Rosé","U",88],["Laranja","U",89]]},
+  {cat:"blusas", nome:"Regata Alcinha", preco:45, fotos:["j_alcinha_azul","j_alcinha_branco"], vars:[["Azul Bebê","U",90],["Branco","U",91]]},
+  {cat:"blusas", nome:"Top Frente Única", preco:35, fotos:["j_topfu_vermelho","j_topfu_marrom"], vars:[["Marrom","U",86],["Vermelho","U",87]]},
+  {cat:"blusas", nome:"Top Avulso", preco:35, fotos:["j_top_vermelho","j_top_azul","j_top_preto","j_top_branco"], vars:[["Azul Claro","U",30],["Vermelho","U",29],["Preto","U",28],["Branco","U",27]]},
+  {cat:"blusas", nome:"Cropped", preco:45, fotos:["j_cropped_tifany"], vars:[["Azul Tiffany","U",71]]},
+  {cat:"blusas", nome:"Blusa Poliamida", preco:35, fotos:["j_poliamida_branco"], vars:[["Branco","U",31]]},
   {cat:"blusas", nome:"Blusão", preco:50, fotos:["n13_0","n13_1"], vars:[["Preto","U",26]]},
-  {cat:"blusas", nome:"Top Avulso", preco:35, fotos:["d11_ph1","d11_in0"], vars:[["Branco","U",27],["Preto","U",28],["Vermelho","U",29],["Azul","U",30]]},
-  {cat:"blusas", nome:"Blusa Poliamida", preco:35, fotos:["d10_in0"], vars:[["Branco","U",31],["Preto","U",32]]},
-  {cat:"blusas", nome:"Regata Frente Única", preco:45, fotos:["d17_in1"], vars:[["Pink","U",33],["Preto","U",34]]},
-  {cat:"blusas", nome:"Regata", preco:45, fotos:["d18_r"], vars:[["Azul","U",35],["Azul Marinho","U",36]]},
-  {cat:"blusas", nome:"T-Shirt", preco:45, fotos:["d17_in0","d18_t"], vars:[["Azul Claro","U",37],["Vinho","U",38],["Preto","U",39],["Lilás","U",40],["Vermelho","U",41]]},
 
-  {cat:"cshort", nome:"Conjunto Short", preco:120, fotos:["n19_0","n19_1"], vars:[["Verde","M",42]]},
-  {cat:"cshort", nome:"Conjunto Frente Única", preco:120, fotos:["n20_0","n20_1"], vars:[["Preto","M",43],["Vermelho","M",44]]},
-  {cat:"cshort", nome:"Conjunto Short", preco:80, fotos:["n21_0","n21_1"], vars:[["Rosa","GG",45]]},
-  {cat:"cshort", nome:"Conjunto Short", preco:100, fotos:["n22_0","n22_1"], vars:[["Preto","M",46],["Vermelho","M",47]]},
-  {cat:"cshort", nome:"Conjunto Short", preco:120, fotos:["n23_0","n23_1"], vars:[["Preto","GG",48]]},
-  {cat:"cshort", nome:"Conjunto Short Frente Única", preco:120, fotos:["n25_0","n25_1"], vars:[["Cinza com Off","M",49]]},
-  {cat:"cshort", nome:"Conjunto Short Duplo", preco:120, fotos:["d27_ph1","d27_in0"], vars:[["Rosa Claro com Azul Claro","M",50]]},
-  {cat:"cshort", nome:"Conjunto Poliamida Canelado", preco:120, fotos:["d22_ph1","d22_in0"], vars:[["Verde","G",51],["Azul Claro","M",52],["Rosa","M",53]]},
+  {cat:"cshort", nome:"Conjunto Short Duplo", preco:120, fotos:["d27_ph1","j_csd_rosaazul"], vars:[["Rosa com Azul","M",50]]},
+  {cat:"cshort", nome:"Conjunto Short Duplo", preco:100, fotos:["n22_0","j_csd_vermelho"], vars:[["Vermelho","M",47]]},
+  {cat:"cshort", nome:"Conjunto Short Frente Única", preco:120, fotos:["n20_0","n25_0","j_cfu_vermelho","j_cfu_preto","j_cfu_offcinza"], vars:[["Vermelho","M",44],["Preto","M",43],["Off com Cinza","M",49]]},
+  {cat:"cshort", nome:"Conjunto Short Poliamida", preco:120, fotos:["n19_0","j_csp_verde","j_csp_terracota"], vars:[["Verde","M",42],["Terracota","M/G",130]]},
+  {cat:"cshort", nome:"Conjunto Short Cós Cruzado", preco:120, fotos:["j_cos_modelo","j_cos_modelo2","j_cos_rosa","j_cos_terracota","j_cos_cinza"], vars:[["Cinza","G",123],["Rosa","M",124],["Terracota","M",125]]},
+  {cat:"cshort", nome:"Conjunto Short Bicolor", preco:120, fotos:["j_csb_modelo","j_csb_azul","j_csb_amarelo","j_csb_pretoverde","j_csb_cinza"], vars:[["Azul com Azul Claro","G",126],["Amarelo com Marrom","G",127],["Preto com Verde","G",128],["Cinza com Cinza Claro","G",129]]},
+  {cat:"cshort", nome:"Conjunto Short Poliamida Canelado", preco:120, fotos:["j_csc_rosa","j_csc_azul"], vars:[["Rosa Bebê","M",53],["Azul Bebê","M",52]]},
+  {cat:"cshort", nome:"Conjunto Short", preco:80, fotos:["n21_0","j_cs_rosa","j_cs_preto"], vars:[["Rosa","GG",45],["Preto","M",46]]},
 
-  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n33_0","n33_1"], vars:[["Rosa com Preto","M",54]]},
-  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n38_0","n38_1"], vars:[["Azul com Roxo","G",55]]},
-  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n35_0","n35_1"], vars:[["Terracota com Rosa","M",56],["Rosa com Preto","M",57]]},
-  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n26_0","n26_1"], vars:[["Roxo com Roxo Claro","G",58],["Marrom com Rosê","G",59]]},
-  {cat:"ccalca", nome:"Conjunto Calça", preco:130, fotos:["n29_0","n29_1"], vars:[["Vinho","M",60],["Vinho/Preto","GG",61],["Preto","G",62]]},
-  {cat:"ccalca", nome:"Conjunto Calça", preco:120, fotos:["n30_0","n30_1"], vars:[["Vinho","GG",63]]},
-  {cat:"ccalca", nome:"Conjunto Poliamida Canelado", preco:130, fotos:["d34_ph1","d34_in0"], vars:[["Preto","G",64],["Verde","G",65]]},
-  {cat:"ccalca", nome:"Conjunto Insp. Lupo", preco:160, fotos:["n28_0","n28_1"], vars:[["Marrom Claro","G",66]]},
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor", preco:120, fotos:["n33_0","n38_0","j_bic_pretoverde","j_bic_pretorosa","j_bic_azullilas","j_bic_lilasroxo","j_bic_marromoff"], vars:[["Preto com Rosa","G",54],["Azul com Lilás","G",55],["Lilás com Roxo","G",118],["Preto com Verde","GG",117],["Marrom com Off","GG",116]]},
+  {cat:"ccalca", nome:"Conjunto Calça Bicolor Um Ombro", preco:120, fotos:["n35_0","j_omb_terracota","j_omb_rosapreto","j_omb_lilasroxo","j_omb_marromrose"], vars:[["Terracota com Rosa","M",56],["Rosa com Preto","M",57],["Lilás com Roxo","G",58],["Marrom com Rosé","G",59]]},
+  {cat:"ccalca", nome:"Conjunto Calça Poliamida", preco:130, fotos:["n29_0","j_pol_vinho","j_pol_preto","j_pol_roxo","j_pol_marrom"], vars:[["Vinho","M",60],["Preto","GG",62,{GG:3}],["Roxo","GG",119],["Marrom","G",120]]},
+  {cat:"ccalca", nome:"Conjunto Calça Duas Alças", preco:120, fotos:["n30_0","j_alc_vinho","j_alc_azul","j_alc_cinza"], vars:[["Vinho","GG",63],["Azul","GG",121],["Cinza","M",122]]},
+  {cat:"ccalca", nome:"Conjunto Calça Poliamida Canelado", preco:130, fotos:["d34_ph1","j_can_verde"], vars:[["Verde","G",65]]},
+  {cat:"ccalca", nome:"Conjunto Inspiração Lupo", preco:160, fotos:["n28_0","j_lupo_marrom"], vars:[["Marrom Claro","GG",66]]},
 
-  {cat:"macacao", nome:"Macacão", preco:150, fotos:["n27_0"], vars:[["Preto","G",67]]},
-  {cat:"macacao", nome:"Macaquinho", preco:130, fotos:["d30_a","d30_b"], vars:[["Preto","U",68],["Roxo","U",69],["Vinho","U",70]]}
+  {cat:"macacao", nome:"Macaquinho com Bolso", preco:130, fotos:["j_macb_modelo","j_macb_modelo2","j_macb_vermelho","j_macb_azul","j_macb_rosa","j_macb_marrom","j_macb_preto"], vars:[["Preto","M",131],["Rosa","M",132],["Azul","M",133],["Marrom","G",134],["Vermelho","G",135]]},
+  {cat:"macacao", nome:"Macaquinho", preco:130, fotos:["j_mac_costas","j_mac_roxo","j_mac_vinho","j_mac_preto"], vars:[["Preto","U",68],["Roxo","U",69],["Vinho","U",70]]},
+  {cat:"macacao", nome:"Macacão", preco:150, fotos:["j_macacao_modelo","n27_0"], vars:[["Preto","G",67]]}
 ];
 /* cores das bolinhas ("X com Y" e "X/Y" viram meio a meio) */
 const CORES = {"azul":"#5B8FD6","azul claro":"#9CC7E8","azul marinho":"#1F2E5C","preto":"#1B1B1B","branco":"#FFFFFF","laranja":"#F26A21",
   "vermelho":"#C8202B","verde":"#1F8A5B","verde militar":"#55603A","roxo":"#6A2C91","roxo claro":"#B79AD6","lilás":"#B79AE0","rosa":"#E26A9A","pink":"#D6228A",
   "rosa bebê":"#F6C6D6","rosa claro":"#F5B7A3","rosê":"#D9A3A0","terracota":"#B5502C","chocolate":"#4E2E22","marrom":"#5A3A2C","marrom claro":"#8A6440",
-  "cinza":"#8C9196","off":"#EFE8DA","vinho":"#7A1630"};
+  "cinza":"#8C9196","off":"#EFE8DA","vinho":"#7A1630","azul escuro":"#22305F","azul tiffany":"#74CDDB","azul bebê":"#8FB8E3","rosé":"#EDB4B2","amarelo manteiga":"#EFDC6A","amarelo":"#F2D675","cinza claro":"#C4C6CC","verde água":"#3F8F95","preto alo":"#1B1B1B","preto adidas":"#1B1B1B"};
 
 /* ======== montagem ======== */
 const brl = v => v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
@@ -482,7 +486,7 @@ function bola(nome){
   return `<span class="bola" style="background:${b ? `linear-gradient(135deg,${a} 50%,${b} 50%)` : a}"></span>`;
 }
 const tam = t => t.split("/").map(x => x === "U" ? "Único" : x).join(" · ");
-/* Cada cor de cada peça tem um número fixo (3º item de vars). SKU = MF-<número>-<tamanho>, ex.: MF-047-M (U = UN) */
+/* Cada cor de cada peça tem um número fixo (3º item de vars). 4º item opcional = unidades quando há mais de 1, ex.: {M:2}. SKU = MF-<número>-<tamanho>, ex.: MF-047-M (U = UN) */
 const n3 = n => String(n).padStart(3, "0");
 const sku = (num, t) => `MF-${n3(num)}-${t === "U" ? "UN" : t}`;
 
