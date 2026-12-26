@@ -1,6 +1,6 @@
 # Moça Fit - Moda Fitness
 
-Catálogo online da Moça Fit (dezembro 2026).
+Catálogo online da Moça Fit.
 
 - `index.html`: a página do catálogo (HTML, CSS e JavaScript no mesmo arquivo)
 - `fotos/`: fotos das peças, logo e ícone
